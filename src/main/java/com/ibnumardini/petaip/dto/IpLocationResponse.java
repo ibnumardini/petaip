@@ -4,7 +4,9 @@ public record IpLocationResponse(
     String ip,
     String countryCode,
     String countryName,
-    String city
+    String city,
+    Double latitude,
+    Double longitude
 ) {
     
 }

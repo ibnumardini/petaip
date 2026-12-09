@@ -26,7 +26,9 @@ public class IpLookupService {
                 ip,
                 response.country().isoCode(),
                 response.country().name(),
-                response.city().name()
+                response.city().name(),
+                response.location().latitude(),
+                response.location().longitude()
         );
     }
 }
