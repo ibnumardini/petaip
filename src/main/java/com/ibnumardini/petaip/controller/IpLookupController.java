@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.io.IOException;
 
 @RestController
-@RequestMapping("/api/ip-lookup")
+@RequestMapping("/api/v1/lookup")
 public class IpLookupController {
     private final IpLookupService ipLookupService;
 
